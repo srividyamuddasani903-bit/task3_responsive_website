@@ -1,0 +1,59 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+    overflow:hidden;
+}
+
+.hero{
+    background:linear-gradient(135deg,#00b894,#00cec9);
+    color:white;
+    padding:20px 20px;
+}
+
+.hero img{
+    width:220px;
+    height:auto;
+    margin-bottom:10px;
+}
+
+.hero h1{
+    font-size:45px;
+    margin:10px 0;
+}
+
+.hero p{
+    margin-bottom:10px;
+}
+
+.card{
+    margin-top:10px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+footer{
+    margin-top:15px;
+    padding:10px;
+}
+
+@media(max-width:768px){
+    body{
+        overflow:auto;
+    }
+
+    .hero{
+        padding:15px;
+    }
+
+    .hero img{
+        width:150px;
+    }
+
+    .hero h1{
+        font-size:30px;
+    }
+}
